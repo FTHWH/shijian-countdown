@@ -151,7 +151,8 @@ cargo run --release
 
 ### 标准环境
 ```powershell
-cd 倒计时软件\shijian
+git clone https://github.com/FTHWH/shijian-countdown.git
+cd shijian-countdown
 cargo test
 cargo build --release
 ```
@@ -201,7 +202,7 @@ shijian-countdown/
 
 ## 设计致意与第三方资源
 
-- **PCL（Plain Craft Launcher）**：同目录 `pcl.exe` 仅作为界面布局与视觉气质的参考：蓝白顶栏、白色侧栏、渐变内容区、圆角胶囊、描边主按钮与轻快的切换手感。时笺没有复用 PCL 的任何代码或素材。
+- **PCL（Plain Craft Launcher）**：仅作为界面布局与视觉气质的参考：蓝白顶栏、白色侧栏、渐变内容区、圆角胶囊、描边主按钮与轻快的切换手感。时笺没有复用 PCL 的任何代码或素材，也与其无隶属关系。
 - **字体**：
   - Noto Sans SC（Regular / Medium / Bold）— SIL Open Font License 1.1，许可文本见 `assets/fonts/OFL-NotoSansSC.txt`。
   - JetBrains Mono（Medium / Bold）— SIL Open Font License 1.1，许可文本见 `assets/fonts/OFL-JetBrainsMono.txt`。
