@@ -1,0 +1,20 @@
+[package]
+name = "shijian"
+version = "1.0.0"
+edition = "2021"
+description = "时笺 — 一款参考 PCL 蓝白布局的 Rust 日程倒计时桌面应用"
+license = "MIT"
+
+[dependencies]
+eframe = { version = "0.31.1", default-features = false, features = ["glow", "default_fonts"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = true
+
